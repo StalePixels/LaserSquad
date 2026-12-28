@@ -1,0 +1,17 @@
+# The program from NextZXOS, with test/next/drive.lua as PINESY_HARNESS_PROBE.
+# A put line cannot have a name with spaces, so NextBASIC gives the tapes their names.
+put $SQUAD_GAME/build/$SQUAD_BUILD/LaserSquad.nex /squad/LaserSquad.nex
+put $SQUAD_1 /squad/1.tzx
+put $SQUAD_2 /squad/2.tzx
+put $SQUAD_3 /squad/3.tzx
+put $SQUAD_4 /squad/4.tzx
+autostart .cd "/squad"
+autostart COPY "1.tzx" TO "Laser Squad Plus Scenarios 1 & 2.tzx"
+autostart COPY "2.tzx" TO "Laser Squad Scenarios 3 - 5.tzx"
+autostart COPY "3.tzx" TO "Laser Squad Scenario 6.tzx"
+autostart COPY "4.tzx" TO "Laser Squad Scenario 7.tzx"
+autostart .nexload LaserSquad.nex
+no-network
+mame -nothrottle
+seconds 900
+timeout 100

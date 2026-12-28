@@ -1,0 +1,161 @@
+{
+ "regions": [
+  {
+   "name": "s1",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 29695,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "s2",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 48613,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "s3",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 46,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "s4",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 18964,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "s5",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 37882,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "s6",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 3,
+     "offset": 46,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "s7",
+   "page": 48,
+   "first": "0xB621",
+   "pieces": [
+    {
+     "file": 4,
+     "offset": 46,
+     "length": 18911
+    }
+   ]
+  },
+  {
+   "name": "core",
+   "page": 51,
+   "first": "0xA64E",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 25637,
+     "length": 3952
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "s1",
+   "region": "s1",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "s2",
+   "region": "s2",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "s3",
+   "region": "s3",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "s4",
+   "region": "s4",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "s5",
+   "region": "s5",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "s6",
+   "region": "s6",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "s7",
+   "region": "s7",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "core",
+   "region": "core",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [],
+ "pictures": [],
+ "data": []
+}

@@ -1,0 +1,31 @@
+# Two players in the scenario with the key SQUAD_KEY: both sides get equipment and places,
+# then both end their turns to turn 6.
+wait 14
+for number
+key $SQUAD_KEY
+wait 1
+for number
+key 4
+for number
+key 2
+wait 0.5
+armour
+for order
+tap space
+wait 0.3
+hold space 5
+wait 0.3
+deploy
+armour
+for order
+snap
+tap space
+wait 0.3
+hold space 5
+wait 0.3
+deploy
+for between
+snap
+auto 6
+for fire
+snap

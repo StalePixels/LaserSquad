@@ -1,0 +1,26 @@
+# A whole game of the scenario with the key SQUAD_KEY in the first list: 1, 2, 3, 5, 6, 7 or 8.
+# The soldiers get a gun, stay where they are, and may fire when somebody comes. The
+# program must come to the end of the game, with no hang on the way.
+wait 14
+for number
+key $SQUAD_KEY
+wait 1
+for number
+key 4
+for number
+key 1
+wait 0.3
+for number
+key 3
+wait 0.5
+armour
+for order
+tap space
+wait 0.3
+hold space 5
+wait 0.3
+deploy
+for between
+arm 110 20
+watch 6
+auto 255

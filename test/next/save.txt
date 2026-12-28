@@ -1,0 +1,48 @@
+# Scenario 1 for one turn, then a save, another turn, and a load: the turn must be the saved one.
+wait 14
+for number
+key 1
+wait 1
+for number
+key 4
+for number
+key 1
+wait 0.3
+for number
+key 3
+wait 0.5
+armour
+for order
+tap space
+wait 0.3
+hold space 5
+wait 0.3
+deploy
+for between
+auto 2
+for fire
+tap space
+for cursor
+tap space
+last 2
+line 2
+for between
+lua SAVED = orig(0xB621, 18911)
+key 2
+wait 3
+for between
+auto 4
+for fire
+tap space
+for cursor
+tap space
+last 2
+line 2
+for between
+key 3
+wait 1
+for number
+key 4
+for between
+lua print("harness: expect saved game " .. (orig(0xB6F8, 9000) == SAVED:sub(0xB6F8 - 0xB621 + 1, 0xB6F8 - 0xB621 + 9000) and "MATCH" or "DIFFERENT"))
+snap
