@@ -97,7 +97,6 @@ void cursor_move(uint8_t with_panel)
         }
     }
     waits = WAITS_NOT;
-    sound(SOUND_KEY);
     cursor_show(0);
 }
 
